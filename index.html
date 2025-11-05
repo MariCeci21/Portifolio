@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfólio | Maria Cecília Guerin</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="fotocecilia.jpg" type="cecilia">
+</head>
+
+<body>
+    <header id="cabecalho" class="cabecalho">
+        <div class="limite">
+            <a href="#inicio" class="logo" aria-label="Ir para o início">Maria Cecília</a>
+
+            <button class="botao-menu" id="botao-menu" aria-label="Abrir menu de navegação" aria-expanded="false">
+                <span class="linha"></span><span class="linha"></span><span class="linha"></span>
+            </button>
+
+            <nav class="navegacao" id="navegacao">
+                <ul class="navegacao__lista">
+                    <li><a class="navegacao__link" href="#inicio">Início</a></li>
+                    <li><a class="navegacao__link" href="#sobre">Sobre</a></li>
+                    <li><a class="navegacao__link" href="#projetos">Projetos</a></li>
+                    <li><a class="navegacao__link" href="#habilidades">Habilidades</a></li>
+                    <li><a class="navegacao__link" href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="inicio" class="secao-hero" aria-label="Apresentação">
+        <div class="limite">
+            <h1 class="titulo-maior">Olá, eu sou</h1>
+            <h2 class="titulo-nome">Maria Cecília Guerin</h2>
+
+            <a class="botao botao--primario" href="Curriculo.pdf" id="botao-curriculo">currículo</a>
+
+            <figure class="foto-wrapper">
+                <img class="foto" src="fotocecilia.jpg" alt="Foto de Maria Cecília" width="520" height="520" loading="lazy" />
+            </figure>
+        </div>
+    </main>
+
+
+    <section id="sobre" class="secao-sobre" aria-label="Sobre mim">
+        <div class="limite">
+            <h2 class="titulo-secao">Sobre Mim</h2>
+
+            <div class="sobre-conteudo">
+                <div class="sobre-texto">
+                    <p>
+                        Sou apaixonada por tecnologia e sempre busco transformar ideias em soluções práticas.
+                        Tenho formação técnica em Informática pelo Colégio Cotemig e atualmente curso Análise e
+                        Desenvolvimento de Sistemas na Faculdade Cotemig. Já tive experiências em projetos acadêmicos
+                        e práticos que envolveram desenvolvimento de sistemas, bancos de dados e infraestrutura. Meu
+                        objetivo é evoluir constantemente como profissional de TI e contribuir em projetos que gerem
+                        impacto real para pessoas e empresas.
+                    </p>
+
+                    <ul class="contato-atalhos">
+                        <li class="contato-item">
+                            <span class="icone" aria-hidden="true">
+
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                    <path
+                                        d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4.236-8 5.333-8-5.333V6l8 5.333L20 6v2.236Z" />
+                                </svg>
+                            </span>
+                            <div class="contato-dados">
+                                <strong class="contato-rotulo">Email</strong>
+                                <a class="contato-valor" href="mailto:mariaceciliaguerindoc@gmail.com">
+                                    mariaceciliaguerindoc@gmail.com
+                                </a>
+                            </div>
+                        </li>
+
+                        <li class="contato-item">
+                            <span class="icone" aria-hidden="true">
+
+                                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                                    <path
+                                        d="M6.6 10.8a15.9 15.9 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.26 11.7 11.7 0 0 0 3.7.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 8a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1 11.7 11.7 0 0 0 .6 3.7 1 1 0 0 1-.26 1Z" />
+                                </svg>
+                            </span>
+                            <div class="contato-dados">
+                                <strong class="contato-rotulo">Telefone</strong>
+                                <a class="contato-valor" href="https://wa.me/5531999970204" target="_blank"
+                                    rel="noopener">
+                                    +55 (31) 99997-0204
+                                </a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <figure class="sobre-foto">
+
+                    <img src="fotocecilia.jpg" alt="Foto de perfil de Maria Cecília" class="sobre-foto__img" width="260" height="260"
+                        loading="lazy">
+                </figure>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="projetos" class="secao-projetos" aria-label="Projetos">
+        <div class="limite">
+            <h2 class="titulo-secao">Projetos</h2>
+
+            <ul class="grade-projetos">
+
+                <li class="projeto-card">
+                    <figure class="projeto-capa">
+
+                        <img src="" alt="" class="projeto-capa__img" width="640" height="360"
+                            loading="lazy">
+                    </figure>
+                    <div class="projeto-info">
+                        <h3 class="projeto-titulo">Reprodução de site</h3>
+                        <p class="projeto-resumo">Esse site fizemos em uma das aulas do Susu, aprendemos varias coisas.
+                        </p>
+                        <div class="projeto-acoes">
+                            <a href="https://github.com/MariCeci21/Reprodu-o-de-Site.git" class="botao botao--primario">ver projeto</a>
+                            <a href="https://github.com/MariCeci21" class="botao botao--primario">Meu Git Hub</a>
+                        </div>
+                    </div>
+                </li>
+
+
+                <li class="projeto-card">
+                    <figure class="projeto-capa">
+                        <img src="" alt="" class="projeto-capa__img" width="640" height="360" loading="lazy">
+                    </figure>
+                    <div class="projeto-info">
+                        <h3 class="projeto-titulo">Jovem script</h3>
+                        <p class="projeto-resumo">Essa atividade aprendemos e começamos a utilizar o Jovem Script.
+                        </p>
+                        <div class="projeto-acoes">
+                            <a href="https://github.com/MariCeci21/JovemScript.git" class="botao botao--primario">ver projeto</a>
+                            <a href="https://github.com/MariCeci21" class="botao botao--primario">Meu Git Hub</a>
+                        </div>
+                    </div>
+                </li>
+
+
+                <li class="projeto-card">
+                    <figure class="projeto-capa">
+                        <img src="" alt="" class="projeto-capa__img" width="640" height="360" loading="lazy">
+                    </figure>
+                    <div class="projeto-info">
+                        <h3 class="projeto-titulo">Atividade Site</h3>
+                        <p class="projeto-resumo">Essa atividade foi um aprendizado para nós, vizemos um site muito interessante utilizando varias tecnicas.
+                        </p>
+                        <div class="projeto-acoes">
+                            <a href="https://github.com/MariCeci21/atividade_sitegit.git" class="botao botao--primario">ver projeto</a>
+                            <a href="https://github.com/MariCeci21" class="botao botao--primario">Meu Git Hub</a>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+
+    <section id="habilidades" class="secao-habilidades" aria-label="Habilidades">
+        <div class="limite">
+            <h2 class="titulo-secao">Habilidades</h2>
+
+            <ul class="grade-habilidades">
+
+                <li class="habilidade-card">
+                    <div class="habilidade-topo">
+
+                        <img class="habilidade-icone" src="database-svgrepo-com.svg" alt="" />
+                        <h3 class="habilidade-titulo">Banco de dados</h3>
+                    </div>
+                    <div class="habilidade-barra" style="--progresso: 85%"><span></span></div>
+                </li>
+
+
+                <li class="habilidade-card">
+                    <div class="habilidade-topo">
+                        <img class="habilidade-icone" src="google-sheets-svgrepo-com.svg" alt="" />
+                        <h3 class="habilidade-titulo">Planilhas do Google</h3>
+                    </div>
+                    <div class="habilidade-barra" style="--progresso: 80%"><span></span></div>
+                </li>
+
+
+                <li class="habilidade-card">
+                    <div class="habilidade-topo">
+                        <img class="habilidade-icone" src="sql-file-format-svgrepo-com.svg" alt="" />
+                        <h3 class="habilidade-titulo">MySQL</h3>
+                    </div>
+                    <div class="habilidade-barra" style="--progresso: 75%"><span></span></div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+
+    <section id="contato" class="secao-contato" aria-label="Entre em contato">
+
+        
+
+        <div class="limite">
+            <h2 class="titulo-secao">Entre em Contato</h2>
+
+            <div class="contato-grade">
+
+                <form id="form-contato" class="cartao-contato contato-formulario" novalidate>
+                    <h3 class="cartao-titulo">Envie uma mensagem</h3>
+
+                    <div class="linha-dupla">
+                        <div class="campo">
+                            <label for="contato-nome">Nome:</label>
+                            <input id="contato-nome" name="nome" type="text" required />
+                        </div>
+
+                        <div class="campo">
+                            <label for="contato-email">Email:</label>
+                            <input id="contato-email" name="email" type="email" required />
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="contato-assunto">Assunto:</label>
+                        <input id="contato-assunto" name="assunto" type="text" required />
+                    </div>
+
+                    <div class="campo">
+                        <label for="contato-mensagem">Mensagem:</label>
+                        <textarea id="contato-mensagem" name="mensagem" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="botao botao--primario">enviar</button>
+                    <p id="contato-status" class="contato-status" role="status" aria-live="polite"></p>
+                </form>
+
+
+                <aside class="cartao-contato contato-info">
+                    <h3 class="cartao-titulo">Informações de contato</h3>
+
+                    <div class="info-bloco">
+                        <strong class="info-rotulo">Email</strong>
+                        <a class="info-valor" href="mailto:mariaceciliaguerindoc@gmail.com">
+                            mariaceciliaguerindoc@gmail.com
+                        </a>
+                    </div>
+
+                    <div class="info-bloco">
+                        <strong class="info-rotulo">Telefone</strong>
+                        <a class="info-valor" href="https://wa.me/5531999970204" target="_blank" rel="noopener">
+                            (31) 99997-0204
+                        </a>
+                    </div>
+                    
+                </aside>
+            </div>
+            
+        </div>
+        
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
